@@ -1,5 +1,5 @@
 {
-    "timestamp": "12:30 PM UTC",
+    "timestamp": "05:40 AM UTC",
     "players": [
         {
             "username": "stable_being24",
@@ -17,14 +17,14 @@
             "avatar": "https://images.chesscomfiles.com/uploads/v1/user/191601043.f07fa024.200x200o.6ce3e3794198.jpg"
         },
         {
-            "username": "bladedamocles",
-            "rapid_elo": 2004,
-            "avatar": "https://images.chesscomfiles.com/uploads/v1/user/364594677.655244df.200x200o.1b138f51f97b.jpg"
-        },
-        {
             "username": "07realguy",
             "rapid_elo": 2003,
             "avatar": "https://images.chesscomfiles.com/uploads/v1/user/229650085.2dc30f4c.200x200o.b92f9f8c7c92.jpg"
+        },
+        {
+            "username": "bladedamocles",
+            "rapid_elo": 1998,
+            "avatar": "https://images.chesscomfiles.com/uploads/v1/user/364594677.655244df.200x200o.1b138f51f97b.jpg"
         },
         {
             "username": "maskedknight_tm",
@@ -77,14 +77,14 @@
             "avatar": "https://www.chess.com/bundles/web/images/user-image.svg"
         },
         {
+            "username": "gwill_15",
+            "rapid_elo": 1369,
+            "avatar": "https://images.chesscomfiles.com/uploads/v1/user/393202483.747adee7.200x200o.74673d420d58.jpg"
+        },
+        {
             "username": "ekumelogie",
             "rapid_elo": 1367,
             "avatar": "https://www.chess.com/bundles/web/images/user-image.svg"
-        },
-        {
-            "username": "gwill_15",
-            "rapid_elo": 1360,
-            "avatar": "https://images.chesscomfiles.com/uploads/v1/user/393202483.747adee7.200x200o.74673d420d58.jpg"
         },
         {
             "username": "chessbrytz",
@@ -118,7 +118,7 @@
         },
         {
             "username": "ihavealowel0",
-            "rapid_elo": 1082,
+            "rapid_elo": 1061,
             "avatar": "https://images.chesscomfiles.com/uploads/v1/user/433489137.338dd756.200x200o.06f3704dec78.jpg"
         },
         {
@@ -153,7 +153,7 @@
         },
         {
             "username": "washed_one",
-            "rapid_elo": 840,
+            "rapid_elo": 865,
             "avatar": "https://images.chesscomfiles.com/uploads/v1/user/636834050.371d03d3.200x200o.e7ab404cc2ab.jpg"
         },
         {
@@ -168,7 +168,7 @@
         },
         {
             "username": "unusualstanford",
-            "rapid_elo": 704,
+            "rapid_elo": 695,
             "avatar": "https://www.chess.com/bundles/web/images/user-image.svg"
         },
         {
@@ -193,7 +193,7 @@
         },
         {
             "username": "merrit939",
-            "rapid_elo": 537,
+            "rapid_elo": 553,
             "avatar": "https://images.chesscomfiles.com/uploads/v1/user/544165431.e49d3913.200x200o.f8009d49835b.jpg"
         },
         {
@@ -213,18 +213,23 @@
         },
         {
             "username": "couchpotato0096",
-            "rapid_elo": 435,
+            "rapid_elo": 451,
             "avatar": "https://images.chesscomfiles.com/uploads/v1/user/533981395.ae2a6d84.200x200o.03ecfb311cbd.jpg"
         },
         {
             "username": "onimilonge",
-            "rapid_elo": 369,
+            "rapid_elo": 383,
             "avatar": "https://www.chess.com/bundles/web/images/user-image.svg"
         },
         {
             "username": "justplayin_g",
             "rapid_elo": 361,
             "avatar": "https://www.chess.com/bundles/web/images/user-image.svg"
+        },
+        {
+            "username": "brainiac846",
+            "rapid_elo": 353,
+            "avatar": "https://images.chesscomfiles.com/uploads/v1/user/394773081.b28c2689.200x200o.fabc101b01de.jpg"
         },
         {
             "username": "god-is-king0",
